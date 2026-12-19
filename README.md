@@ -8,12 +8,12 @@ Multi-Turn Task Runner (`v0.4.0`) is a multi-harness agent plugin for **Hermes A
 
 | Priority | Harness | Installation |
 | :--- | :--- | :--- |
-| **1** | **Hermes Agent** | Symlink `~/.hermes/plugins/task-runner -> $HOME/.agents/plugins/task-runner/plugins/long-running-tasks-plugin` and run `hermes plugins enable task-runner` (native Agent Plugins v1 `plugin.json` + `mcp.json`) |
-| **2** | **Pi Coder (`pi`)** | `pi install $HOME/.agents/plugins/task-runner/plugins/long-running-tasks-plugin` + `pi mcp add task-runner --cwd "$HOME/.agents/plugins/task-runner/plugins/long-running-tasks-plugin" -- uv run --locked --project "$HOME/.agents/plugins/task-runner/plugins/long-running-tasks-plugin" python -m long_running_tasks.mcp_server` |
+| **1** | **Hermes Agent** | Symlink `~/.hermes/plugins/task-runner -> $HOME/.agents/plugins/task-runner/plugins/task-runner` and run `hermes plugins enable task-runner` (native Agent Plugins v1 `plugin.json` + `mcp.json`) |
+| **2** | **Pi Coder (`pi`)** | `pi install $HOME/.agents/plugins/task-runner/plugins/task-runner` + `pi mcp add task-runner --cwd "$HOME/.agents/plugins/task-runner/plugins/task-runner" -- uv run --locked --project "$HOME/.agents/plugins/task-runner/plugins/task-runner" python -m long_running_tasks.mcp_server` |
 | **3** | **Codex CLI (`codex`)** | Register via [Governor](https://github.com/averyfreeman/plugin-governor) or `codex plugin marketplace add` |
-| **4** | **Antigravity CLI (`agy`) & IDE** | Symlink `~/.gemini/config/plugins/task-runner -> $HOME/.agents/plugins/task-runner/plugins/long-running-tasks-plugin` and run `agy plugin enable task-runner` |
+| **4** | **Antigravity CLI (`agy`) & IDE** | Symlink `~/.gemini/config/plugins/task-runner -> $HOME/.agents/plugins/task-runner/plugins/task-runner` and run `agy plugin enable task-runner` |
 
-See the [plugin README](plugins/long-running-tasks-plugin/README.md) for
+See the [plugin README](plugins/task-runner/README.md) for
 preparation, MCP and CLI examples, approval modes, testing, and recovery.
 
 Created and maintained by Avery Freeman. Released under the [MIT License](LICENSE).

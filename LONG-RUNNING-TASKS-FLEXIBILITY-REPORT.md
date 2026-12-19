@@ -32,10 +32,10 @@ The first is desirable for Personalization and Default Prompt integration. The s
 
 The existing implementation already has a strong execution boundary:
 
-- `plugins/long-running-tasks-plugin/.codex-plugin/plugin.json` exposes a broad `defaultPrompt`. That field is best treated as a user-facing starter instruction, not as an unconditional per-turn execution rule.
-- `plugins/long-running-tasks-plugin/skills/long-running-tasks/SKILL.md` requires an explicitly chosen repository, a clean Git state, `TASK.md`, `PLAN.md`, an explicit verification command, and a worktree-managed execution model.
-- `plugins/long-running-tasks-plugin/src/long_running_tasks/mcp_server.py` requires an explicit repository path for `start_run` and describes the operation as durable work.
-- `plugins/long-running-tasks-plugin/src/long_running_tasks/runner.py` enforces repository and planning prerequisites, executes verification through `/bin/sh -c`, records checkpoints, and owns worktree/task lifecycle behavior. It deliberately does not silently merge or push user work.
+- `plugins/task-runner/.codex-plugin/plugin.json` exposes a broad `defaultPrompt`. That field is best treated as a user-facing starter instruction, not as an unconditional per-turn execution rule.
+- `plugins/task-runner/skills/long-running-tasks/SKILL.md` requires an explicitly chosen repository, a clean Git state, `TASK.md`, `PLAN.md`, an explicit verification command, and a worktree-managed execution model.
+- `plugins/task-runner/src/long_running_tasks/mcp_server.py` requires an explicit repository path for `start_run` and describes the operation as durable work.
+- `plugins/task-runner/src/long_running_tasks/runner.py` enforces repository and planning prerequisites, executes verification through `/bin/sh -c`, records checkpoints, and owns worktree/task lifecycle behavior. It deliberately does not silently merge or push user work.
 
 The flexibility change should therefore target routing and activation metadata before changing the executor. Weakening the executor to accommodate ambient invocation would make the safety contract less reliable.
 

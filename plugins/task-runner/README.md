@@ -49,7 +49,7 @@ publish.
 Ask Codex to start a durable run for an explicit repository:
 
 ~~~text
-$long-running-tasks-plugin:long-running-tasks
+$task-runner:long-running-tasks
 Start a durable run for /absolute/path/to/repo with approval_mode=policy.
 Continue verified slices automatically, pause for failures, risk, ambiguity,
 or merge/publish intent, and never push or merge automatically.
@@ -105,7 +105,7 @@ exit; the repository lock remains held until the worker is gone.
 The CLI uses the same core library and external runtime store:
 
 ~~~sh
-cd /path/to/long-running-tasks-plugin/plugins/long-running-tasks-plugin
+cd /path/to/task-runner/plugins/task-runner
 
 # Start a durable worker and return immediately.
 uv run --locked long-running-tasks start /absolute/path/to/repo \
