@@ -2,7 +2,7 @@
 
 ![Multi-Turn Task Runner hero](assets/hero.png)
 
-Multi-Turn Task Runner (`v0.3.0`) is a multi-harness agent plugin for **Hermes Agent**, **Pi Coder (`pi`)**, **OpenAI Codex CLI (`codex`)**, and **Antigravity CLI (`agy`) / Antigravity IDE**. It executes explicit `TASK.md` and `PLAN.md` specifications as isolated, verifiable, recoverable Git worktree slices via a locked Python stdio MCP server.
+Multi-Turn Task Runner (`v0.4.0`) is a multi-harness agent plugin for **Hermes Agent**, **Pi Coder (`pi`)**, **OpenAI Codex CLI (`codex`)**, and **Antigravity CLI (`agy`) / Antigravity IDE**. It executes explicit `TASK.md` and `PLAN.md` specifications as isolated, verifiable, recoverable Git worktree slices via a locked Python stdio MCP server compatible with MCP 1.x and 2.x.
 
 ## Supported Harnesses
 

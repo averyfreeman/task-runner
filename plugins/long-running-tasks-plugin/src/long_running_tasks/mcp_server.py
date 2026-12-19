@@ -1,19 +1,19 @@
 from __future__ import annotations
 
 import asyncio
+import inspect
 import json
 from typing import Any
 
 from mcp.server import Server
 from mcp.server.stdio import stdio_server
-from mcp.types import TextContent, Tool, ToolAnnotations
+from mcp.types import CallToolResult, ListToolsResult, TextContent, Tool, ToolAnnotations
 
 from .runner import RunError, RunManager
 from .store import StoreError
 
 
 manager = RunManager()
-server = Server("long-running-tasks")
 
 
 TOOL_DEFINITIONS = [
@@ -115,13 +115,11 @@ def _text(value: Any) -> list[TextContent]:
     return [TextContent(type="text", text=json.dumps(value, indent=2, sort_keys=True, default=str))]
 
 
-@server.list_tools()
 async def list_tools() -> list[Tool]:
     return TOOL_DEFINITIONS
 
 
-@server.call_tool()
-async def call_tool(name: str, arguments: dict) -> list[TextContent]:
+async def call_tool(name: str, arguments: dict | None) -> list[TextContent]:
     arguments = arguments or {}
     try:
         if name == "start_run":
@@ -165,6 +163,32 @@ async def call_tool(name: str, arguments: dict) -> list[TextContent]:
         return _text({"error": str(exc), "tool": name})
     except Exception as exc:  # pragma: no cover - defensive MCP boundary
         return _text({"error": f"Unhandled tool error: {exc}", "tool": name})
+
+
+def _build_server() -> Server:
+    """Create a low-level MCP server compatible with both MCP 1.x and 2.x."""
+    parameters = inspect.signature(Server).parameters
+    if "on_list_tools" in parameters:
+        async def handle_list_tools(_ctx: Any, _params: Any) -> ListToolsResult:
+            return ListToolsResult(tools=await list_tools())
+
+        async def handle_call_tool(_ctx: Any, params: Any) -> CallToolResult:
+            content = await call_tool(params.name, params.arguments)
+            return CallToolResult(content=content)
+
+        return Server(
+            "long-running-tasks",
+            on_list_tools=handle_list_tools,
+            on_call_tool=handle_call_tool,
+        )
+
+    legacy = Server("long-running-tasks")
+    getattr(legacy, "list_tools")()(list_tools)
+    getattr(legacy, "call_tool")()(call_tool)
+    return legacy
+
+
+server = _build_server()
 
 
 async def _main() -> None:

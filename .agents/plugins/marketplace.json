@@ -1,16 +1,16 @@
 {
-  "name": "long-running-tasks-plugin-marketplace",
+  "name": "task-runner-marketplace",
   "interface": {
-    "displayName": "Long Running Tasks Plugin"
+    "displayName": "Multi-Turn Task Runner"
   },
   "plugins": [
     {
-      "name": "long-running-tasks-plugin",
+      "name": "task-runner",
       "source": {
         "source": "git-subdir",
-        "url": "https://github.com/averyfreeman/Codex-long-running-task-plugin.git",
+        "url": "https://github.com/averyfreeman/task-runner.git",
         "path": "./plugins/long-running-tasks-plugin",
-        "ref": "v0.1.2"
+        "ref": "v0.4.0"
       },
       "policy": {
         "installation": "AVAILABLE",

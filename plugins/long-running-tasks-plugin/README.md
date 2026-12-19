@@ -1,6 +1,6 @@
 # Multi-Turn Task Runner (`task-runner`)
 
-Multi-Turn Task Runner (`v0.3.0`) turns an explicit `TASK.md` and strict `PLAN.md` into
+Multi-Turn Task Runner (`v0.4.0`) turns an explicit `TASK.md` and strict `PLAN.md` into
 isolated, verifiable agent slices across **Hermes Agent**, **Pi Coder**, **Codex**, and
 **Antigravity CLI / IDE**. Each successful slice updates the plan,
 records versioned state, creates an implementation checkpoint, and adds an
