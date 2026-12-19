@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "task-runner",
+  "displayName": "Multi-Turn Task Runner",
+  "version": "0.3.0",
+  "description": "Multi-Turn Task Runner: execute explicit TASK.md and PLAN.md plans as isolated, verifiable, recoverable worktree slices.",
+  "author": {
+    "name": "Avery Freeman",
+    "url": "https://github.com/averyfreeman"
+  },
+  "homepage": "https://github.com/averyfreeman/task-runner",
+  "repository": "https://github.com/averyfreeman/task-runner",
+  "license": "MIT",
+  "keywords": [
+    "task-runner",
+    "long-running-tasks",
+    "mcp",
+    "worktrees",
+    "orchestration",
+    "hermes-plugin"
+  ]
+}

@@ -1,7 +1,8 @@
-# Long-Running Tasks
+# Multi-Turn Task Runner (`task-runner`)
 
-Long-Running Tasks turns an explicit `TASK.md` and strict `PLAN.md` into
-isolated, verifiable Codex slices. Each successful slice updates the plan,
+Multi-Turn Task Runner (`v0.3.0`) turns an explicit `TASK.md` and strict `PLAN.md` into
+isolated, verifiable agent slices across **Hermes Agent**, **Pi Coder**, **Codex**, and
+**Antigravity CLI / IDE**. Each successful slice updates the plan,
 records versioned state, creates an implementation checkpoint, and adds an
 annotated Git tag.
 

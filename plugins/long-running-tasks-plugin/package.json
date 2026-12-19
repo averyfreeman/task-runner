@@ -1,0 +1,29 @@
+{
+  "name": "task-runner",
+  "version": "0.3.0",
+  "description": "Multi-Turn Task Runner: execute explicit TASK.md and PLAN.md plans as isolated, verifiable, recoverable Git worktree slices.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Avery Freeman",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/averyfreeman/task-runner.git"
+  },
+  "homepage": "https://github.com/averyfreeman/task-runner#readme",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "hermes-plugin",
+    "agent-plugins",
+    "task-runner",
+    "mcp",
+    "worktrees"
+  ],
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "pi": {
+    "skills": ["./skills"],
+    "extensions": ["./extensions/task-runner-pi.ts"]
+  }
+}

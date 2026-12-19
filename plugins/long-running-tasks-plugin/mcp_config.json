@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "task_runner": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--locked",
+        "--project",
+        "${PLUGIN_ROOT}",
+        "python",
+        "-m",
+        "long_running_tasks.mcp_server"
+      ],
+      "cwd": "${PLUGIN_ROOT}"
+    }
+  }
+}

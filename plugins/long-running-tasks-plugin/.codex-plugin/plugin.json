@@ -1,15 +1,19 @@
 {
-  "name": "long-running-tasks-plugin",
-  "version": "0.1.2",
-  "description": "Run explicit repository tasks as isolated, verifiable, recoverable Codex slices.",
+  "name": "task-runner",
+  "version": "0.3.0",
+  "description": "Multi-Turn Task Runner: execute explicit repository tasks as isolated, verifiable, recoverable slices.",
   "author": {
-    "name": "Avery Freeman"
+    "name": "Avery Freeman",
+    "url": "https://github.com/averyfreeman"
   },
+  "homepage": "https://github.com/averyfreeman/task-runner",
+  "repository": "https://github.com/averyfreeman/task-runner",
+  "license": "MIT",
   "skills": "./skills/",
   "interface": {
-    "displayName": "Long-Running Tasks",
-    "shortDescription": "Run isolated, verifiable Codex task slices.",
-    "longDescription": "Long-Running Tasks orchestrates explicit TASK.md and PLAN.md work through isolated Git worktrees, verification gates, checkpoints, recovery, and async MCP status tools.",
+    "displayName": "Multi-Turn Task Runner",
+    "shortDescription": "Run isolated, verifiable multi-turn task slices.",
+    "longDescription": "Multi-Turn Task Runner orchestrates explicit TASK.md and PLAN.md work through isolated Git worktrees, verification gates, checkpoints, recovery, and async MCP status tools.",
     "developerName": "Avery Freeman",
     "category": "Developer Tools",
     "capabilities": [
