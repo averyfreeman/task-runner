@@ -16,10 +16,10 @@ interface PiExtensionAPI {
 
 export default function (pi: PiExtensionAPI) {
   pi.registerCommand("task-runner-info", {
-    description: "Show Multi-Turn Task Runner plugin status and MCP setup",
+    description: "Show Multi-Turn Task Runner plugin status and queue setup",
     handler: async (_args, ctx) => {
       ctx.ui.notify(
-        "Multi-Turn Task Runner (v0.4.0) active. Register MCP with: pi mcp add task-runner --cwd <plugin-root> -- uv run --locked --project <plugin-root> python -m long_running_tasks.mcp_server",
+        "Multi-Turn Task Runner (v0.5.0) active: 2 skills (to-tickets, run-tasks). Queue with python3 scripts/task_queue.py.",
         "info",
       );
     },

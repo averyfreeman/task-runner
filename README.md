@@ -2,19 +2,18 @@
 
 ![Multi-Turn Task Runner hero](assets/hero.png)
 
-Multi-Turn Task Runner (`v0.4.0`) is a multi-harness agent plugin for **Hermes Agent**, **Pi Coder (`pi`)**, **OpenAI Codex CLI (`codex`)**, and **Antigravity CLI (`agy`) / Antigravity IDE**. It executes explicit `TASK.md` and `PLAN.md` specifications as isolated, verifiable, recoverable Git worktree slices via a locked Python stdio MCP server compatible with MCP 1.x and 2.x.
+Multi-Turn Task Runner (`v0.5.0`) is a plugin for **Hermes Agent**, **Pi Coder (`pi`)**, **OpenAI Codex CLI (`codex`)**, and **Antigravity CLI (`agy`) / Antigravity IDE**. It slices approved specs into a `PLAN.md` and runs queued tasks one at a time in the current checkout.
 
 ## Supported Harnesses
 
 | Priority | Harness | Installation |
 | :--- | :--- | :--- |
-| **1** | **Hermes Agent** | Symlink `~/.hermes/plugins/task-runner -> $HOME/.agents/plugins/task-runner/plugins/task-runner` and run `hermes plugins enable task-runner` (native Agent Plugins v1 `plugin.json` + `mcp.json`) |
-| **2** | **Pi Coder (`pi`)** | `pi install $HOME/.agents/plugins/task-runner/plugins/task-runner` + `pi mcp add task-runner --cwd "$HOME/.agents/plugins/task-runner/plugins/task-runner" -- uv run --locked --project "$HOME/.agents/plugins/task-runner/plugins/task-runner" python -m long_running_tasks.mcp_server` |
+| **1** | **Hermes Agent** | Symlink `~/.hermes/plugins/task-runner -> $HOME/.agents/plugins/task-runner/plugins/task-runner` and run `hermes plugins enable task-runner` |
+| **2** | **Pi Coder (`pi`)** | `pi install $HOME/.agents/plugins/task-runner/plugins/task-runner` |
 | **3** | **Codex CLI (`codex`)** | Register via [Governor](https://github.com/averyfreeman/plugin-governor) or `codex plugin marketplace add` |
 | **4** | **Antigravity CLI (`agy`) & IDE** | Symlink `~/.gemini/config/plugins/task-runner -> $HOME/.agents/plugins/task-runner/plugins/task-runner` and run `agy plugin enable task-runner` |
 
-See the [plugin README](plugins/task-runner/README.md) for
-preparation, MCP and CLI examples, approval modes, testing, and recovery.
+See the [plugin README](plugins/task-runner/README.md) for queue commands, recovery, and development checks.
 
 Created and maintained by Avery Freeman. Released under the [MIT License](LICENSE).
 

@@ -1,7 +1,7 @@
 {
   "name": "task-runner",
-  "version": "0.4.0",
-  "description": "Multi-Turn Task Runner: execute explicit repository tasks as isolated, verifiable, recoverable slices.",
+  "version": "0.5.0",
+  "description": "Multi-Turn Task Runner: slice plans into tickets and run queued tasks with visible state and recovery.",
   "author": {
     "name": "Avery Freeman",
     "url": "https://github.com/averyfreeman"
@@ -12,16 +12,15 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "Multi-Turn Task Runner",
-    "shortDescription": "Run isolated, verifiable multi-turn task slices.",
-    "longDescription": "Multi-Turn Task Runner orchestrates explicit TASK.md and PLAN.md work through isolated Git worktrees, verification gates, checkpoints, recovery, and async MCP status tools.",
+    "shortDescription": "Run queued to-tickets PLAN.md tasks.",
+    "longDescription": "Multi-Turn Task Runner slices approved specs with to-tickets and runs PLAN.md tasks one at a time in the current checkout with a persistent queue, dependency blocking, evidence checks, failure retry, and crash recovery.",
     "developerName": "Avery Freeman",
     "category": "Developer Tools",
     "capabilities": [
-      "Async task orchestration",
-      "Git checkpointing",
-      "Run recovery"
+      "Task queue",
+      "Dependency ordering",
+      "Failure recovery"
     ],
-    "defaultPrompt": "Use long-running task orchestration for this explicit repository task."
-  },
-  "mcpServers": "./.mcp.json"
+    "defaultPrompt": "Use task-runner to slice this spec and run the tasks from PLAN.md."
+  }
 }

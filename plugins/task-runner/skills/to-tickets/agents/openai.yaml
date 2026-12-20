@@ -1,0 +1,5 @@
+interface:
+  display_name: "To Tickets & Execution Plan"
+  short_description: "Slice specs or designs into TDD execution plans (PLAN.md) or dependency-ordered tickets"
+policy:
+  allow_implicit_invocation: true
