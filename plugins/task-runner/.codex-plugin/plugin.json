@@ -1,6 +1,6 @@
 {
   "name": "task-runner",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "Multi-Turn Task Runner: slice plans into tickets and run queued tasks with visible state and recovery.",
   "author": {
     "name": "Avery Freeman",

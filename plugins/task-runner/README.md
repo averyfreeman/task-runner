@@ -1,6 +1,6 @@
 # Multi-Turn Task Runner (`task-runner`)
 
-Multi-Turn Task Runner (`v0.5.0`) turns a `to-tickets` `PLAN.md` into a local task queue across **Hermes Agent**, **Pi Coder**, **Codex**, and **Antigravity CLI / IDE**. It runs one task at a time in the current checkout.
+Multi-Turn Task Runner (`v0.5.1`) turns a `to-tickets` `PLAN.md` into a local task queue across **Hermes Agent**, **Pi Coder**, **Codex**, and **Antigravity CLI / IDE**. It runs one task at a time in the current checkout.
 
 ## Workflow
 

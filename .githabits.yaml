@@ -17,8 +17,8 @@ actions:
 remote:
   provider: github
   owner: averyfreeman
-  name: Codex-long-running-task-plugin
+  name: task-runner
   visibility: public
   alias: origin
   status: configured
-  url: https://github.com/averyfreeman/Codex-long-running-task-plugin.git
+  url: https://github.com/averyfreeman/task-runner.git

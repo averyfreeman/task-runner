@@ -19,7 +19,7 @@ export default function (pi: PiExtensionAPI) {
     description: "Show Multi-Turn Task Runner plugin status and queue setup",
     handler: async (_args, ctx) => {
       ctx.ui.notify(
-        "Multi-Turn Task Runner (v0.5.0) active: 2 skills (to-tickets, run-tasks). Queue with python3 scripts/task_queue.py.",
+        "Multi-Turn Task Runner (v0.5.1) active: 2 skills (to-tickets, run-tasks). Queue with python3 scripts/task_queue.py.",
         "info",
       );
     },
