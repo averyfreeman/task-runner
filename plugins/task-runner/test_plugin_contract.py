@@ -49,6 +49,7 @@ class PluginContractTest(unittest.TestCase):
         self.assertIn(".task-runner/", gitignore)
         self.assertFalse((REPO_ROOT / ".githabits.yaml").exists())
         self.assertTrue((REPO_ROOT / "site" / "astro.config.mjs").is_file())
+        self.assertTrue((REPO_ROOT / ".github" / "workflows" / "pages.yml").is_file())
         spec_dir = REPO_ROOT / "specs" / "001-standardized-workflow-directives"
         self.assertTrue((spec_dir / "spec.md").is_file())
         self.assertTrue((spec_dir / "tasks.md").is_file())

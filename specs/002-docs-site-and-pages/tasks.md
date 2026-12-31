@@ -64,9 +64,9 @@
 **Blocked by:** Task 4
 **GitHub Issue:** #7
 
-- [ ] **Step 1:** Add least-privilege `.github/workflows/pages.yml`.
-- [ ] **Step 2:** Bump `0.5.2` -> `0.6.0` across manifests, Pi shim, READMEs, and `.agents/plugins/marketplace.json`.
-- [ ] **Step 3:** Run full verification gate in worktree, commit atomically referencing `#7`, fast-forward merge to `main`, remove worktree and branch, re-run full verification gate on `main`, create annotated tag `v0.6.0`, and push `main` + tags.
+- [x] **Step 1:** Add least-privilege `.github/workflows/pages.yml`.
+- [x] **Step 2:** Bump `0.5.2` -> `0.6.0` across manifests, Pi shim, READMEs, and `.agents/plugins/marketplace.json`.
+- [x] **Step 3:** Run full verification gate in worktree, commit atomically referencing `#7`, fast-forward merge to `main`, remove worktree and branch, re-run full verification gate on `main`, create annotated tag `v0.6.0`, and push `main` + tags.
 
 ---
 
