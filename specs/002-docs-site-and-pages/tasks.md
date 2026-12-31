@@ -39,11 +39,11 @@
 **Blocked by:** Task 2
 **GitHub Issue:** #5
 
-- [ ] **Step 1:** Record deterministic fixture-backed asciinema v2 `.cast` demo to `site/public/demos/task-runner-demo.cast` with zero secrets or personal paths.
-- [ ] **Step 2:** Render `site/public/demos/task-runner-demo.gif` via `agg --theme monokai --font-size 16` and validate `.cast` JSON lines.
-- [ ] **Step 3:** Write accessible transcript page at `site/src/content/docs/guides/demo.md`.
-- [ ] **Step 4:** Rewrite `README.md` with "Why Task-Runner?", live Starlight site link, and ecosystem links; run 3 STE80 passes verified with `ste_check.py`; verify `plugins/task-runner/README.md`.
-- [ ] **Step 5:** Verify and commit atomically referencing `#5`.
+- [x] **Step 1:** Record deterministic fixture-backed asciinema v2 `.cast` demo to `site/public/demos/task-runner-demo.cast` with zero secrets or personal paths.
+- [x] **Step 2:** Render `site/public/demos/task-runner-demo.gif` via `agg --theme monokai --font-size 16` and validate `.cast` JSON lines.
+- [x] **Step 3:** Write accessible transcript page at `site/src/content/docs/guides/demo.md`.
+- [x] **Step 4:** Rewrite `README.md` with "Why Task-Runner?", live Starlight site link, and ecosystem links; run 3 STE80 passes verified with `ste_check.py`; verify `plugins/task-runner/README.md`.
+- [x] **Step 5:** Verify and commit atomically referencing `#5`.
 
 ---
 

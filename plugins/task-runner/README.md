@@ -39,6 +39,8 @@ agy plugin validate .
 
 ## Attribution and license
 
+Full documentation, terminal demo, and API reference: [averyfreeman.github.io/task-runner](https://averyfreeman.github.io/task-runner/).
+
 Created and maintained by Avery Freeman. Source repository: [task-runner](https://github.com/averyfreeman/task-runner).
 
 Released under the [MIT License](LICENSE), copyright © 2026 Avery Freeman.
