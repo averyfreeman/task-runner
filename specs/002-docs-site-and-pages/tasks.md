@@ -26,11 +26,11 @@
 **Blocked by:** Task 1
 **GitHub Issue:** #4
 
-- [ ] **Step 1:** Add Google-style PEP 257 docstrings to all 18 public classes and functions in `plugins/task-runner/scripts/task_queue.py`.
-- [ ] **Step 2:** Verify with `ruff check`, `pdoc --docformat google`, and unit tests.
-- [ ] **Step 3:** Add TSDoc comments to `plugins/task-runner/extensions/task-runner-pi.ts`.
-- [ ] **Step 4:** Create stdlib-only `scripts/gen_api_docs.py` that parses `task_queue.py` via `ast` and writes `site/src/content/docs/reference/task-queue-api.md`.
-- [ ] **Step 5:** Verify and commit atomically referencing `#4`.
+- [x] **Step 1:** Add Google-style PEP 257 docstrings to all 18 public classes and functions in `plugins/task-runner/scripts/task_queue.py`.
+- [x] **Step 2:** Verify with `ruff check`, `pdoc --docformat google`, and unit tests.
+- [x] **Step 3:** Add TSDoc comments to `plugins/task-runner/extensions/task-runner-pi.ts`.
+- [x] **Step 4:** Create stdlib-only `scripts/gen_api_docs.py` that parses `task_queue.py` via `ast` and writes `site/src/content/docs/reference/task-queue-api.md`.
+- [x] **Step 5:** Verify and commit atomically referencing `#4`.
 
 ---
 
