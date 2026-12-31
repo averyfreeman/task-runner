@@ -1,7 +1,6 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "task-runner",
-  "displayName": "Multi-Turn Task Runner",
   "version": "0.5.2",
   "description": "Multi-Turn Task Runner: slice plans into tickets and run queued tasks with visible state and recovery.",
   "author": {
