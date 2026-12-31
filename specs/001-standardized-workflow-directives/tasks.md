@@ -24,6 +24,6 @@
 **Blocked by:** Task 1
 **GitHub Issue:** #2
 
-- [ ] **Step 1: Add contract test assertions in `plugins/task-runner/test_plugin_contract.py`**
-- [ ] **Step 2: Bump `0.5.1` -> `0.5.2` across manifests, Pi shim, READMEs, and `.agents/plugins/marketplace.json`**
-- [ ] **Step 3: Run full verification (`test_task_queue`, `test_plugin_contract`, `hermes`, `agy`) and commit atomically referencing `#2`**
+- [x] **Step 1: Add contract test assertions in `plugins/task-runner/test_plugin_contract.py`**
+- [x] **Step 2: Bump `0.5.1` -> `0.5.2` across manifests, Pi shim, READMEs, and `.agents/plugins/marketplace.json`**
+- [x] **Step 3: Run full verification (`test_task_queue`, `test_plugin_contract`, `hermes`, `agy`) and commit atomically referencing `#2`**
