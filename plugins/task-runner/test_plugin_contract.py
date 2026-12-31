@@ -29,6 +29,10 @@ class PluginContractTest(unittest.TestCase):
         }
         self.assertEqual(len(versions), 1, f"Mismatched manifest versions: {versions}")
 
+    def test_plugin_json_omits_unknown_display_name(self) -> None:
+        manifest = json.loads((ROOT / "plugin.json").read_text(encoding="utf-8"))
+        self.assertNotIn("displayName", manifest)
+
     def test_repo_standardized_workflow_contract(self) -> None:
         agents_path = REPO_ROOT / "AGENTS.md"
         if not agents_path.is_file():
@@ -43,6 +47,8 @@ class PluginContractTest(unittest.TestCase):
         gitignore = (REPO_ROOT / ".gitignore").read_text(encoding="utf-8").splitlines()
         self.assertIn(".worktrees/", gitignore)
         self.assertIn(".task-runner/", gitignore)
+        self.assertFalse((REPO_ROOT / ".githabits.yaml").exists())
+        self.assertTrue((REPO_ROOT / "site" / "astro.config.mjs").is_file())
         spec_dir = REPO_ROOT / "specs" / "001-standardized-workflow-directives"
         self.assertTrue((spec_dir / "spec.md").is_file())
         self.assertTrue((spec_dir / "tasks.md").is_file())

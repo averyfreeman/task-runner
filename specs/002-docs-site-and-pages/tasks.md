@@ -52,10 +52,10 @@
 **Blocked by:** Task 3
 **GitHub Issue:** #6
 
-- [ ] **Step 1:** Scaffold `site/` (outside `plugins/task-runner/`) with `pnpm`, Astro `^7.5.5`, `@astrojs/starlight` `^0.43.4`, `passthroughImageService()`, splash landing page (`index.mdx`) with `hero.png`, guides, architecture blueprint, and generated API reference.
-- [ ] **Step 2:** Run `python3 scripts/gen_api_docs.py`, `pnpm --dir site install`, and verify `pnpm --dir site build` exits `0`.
-- [ ] **Step 3:** Extend `plugins/task-runner/test_plugin_contract.py` (guarding repo-only checks when outside repo root).
-- [ ] **Step 4:** Verify and commit atomically referencing `#6`.
+- [x] **Step 1:** Scaffold `site/` (outside `plugins/task-runner/`) with `pnpm`, Astro `^7.5.5`, `@astrojs/starlight` `^0.43.4`, `passthroughImageService()`, splash landing page (`index.mdx`) with `hero.png`, guides, architecture blueprint, and generated API reference.
+- [x] **Step 2:** Run `python3 scripts/gen_api_docs.py`, `pnpm --dir site install`, and verify `pnpm --dir site build` exits `0`.
+- [x] **Step 3:** Extend `plugins/task-runner/test_plugin_contract.py` (guarding repo-only checks when outside repo root).
+- [x] **Step 4:** Verify and commit atomically referencing `#6`.
 
 ---
 

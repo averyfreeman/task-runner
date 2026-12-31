@@ -1,0 +1,41 @@
+---
+title: Multi-Turn Task Runner
+description: Slice approved specs into a dependency-ordered PLAN.md and run queued tasks one at a time with evidence checks and crash recovery.
+template: splash
+hero:
+  tagline: Persistent local task queue and ticket slicer for Hermes, Pi Coder, Codex, and Antigravity. Python 3.11+ stdlib only.
+  image:
+    file: ../../assets/hero.png
+    alt: Multi-Turn Task Runner illustration
+  actions:
+    - text: Get Started
+      link: /task-runner/guides/getting-started/
+      icon: right-arrow
+    - text: Watch Terminal Demo
+      link: /task-runner/guides/demo/
+      icon: laptop
+      variant: secondary
+    - text: View on GitHub
+      link: https://github.com/averyfreeman/task-runner
+      icon: external
+      variant: minimal
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+## Core Guarantees
+
+<CardGrid stagger>
+  <Card title="One Queue on Disk" icon="document">
+    Parses <code>### Task N:</code> blocks into <code>.task-runner/queue.json</code> using atomic writes so every turn and coding client sees the exact same state.
+  </Card>
+  <Card title="Dependency & Concurrency Guards" icon="approve-check">
+    Enforces <code>**Blocked by:**</code> edges and prevents a second task from starting while another task is still <code>running</code>.
+  </Card>
+  <Card title="Evidence-Gated Completion" icon="magnifier">
+    Requires non-empty verification output in <code>done --evidence "..."</code> and never retries failed tasks without an explicit <code>retry &lt;ID&gt;</code>.
+  </Card>
+  <Card title="Worktree-Free Crash Recovery" icon="rocket">
+    Runs in your active checkout with zero hidden branches or daemons. Interrupted sessions resume cleanly with <code>recover</code>.
+  </Card>
+</CardGrid>

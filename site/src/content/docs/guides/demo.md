@@ -12,7 +12,7 @@ This walkthrough shows a complete task queue lifecycle against a two-task `PLAN.
 
 ## Fixture `PLAN.md`
 
-```markdown
+```text
 # Feature Plan
 
 ### Task 1: Add schema validator
