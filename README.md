@@ -2,7 +2,7 @@
 
 ![Multi-Turn Task Runner hero](assets/hero.png)
 
-Multi-Turn Task Runner (`v0.6.0`) is a plugin for **Hermes Agent**, **Pi Coder (`pi`)**, **OpenAI Codex CLI (`codex`)**, and **Antigravity CLI (`agy`) / Antigravity IDE**. It slices approved specs into a `PLAN.md` file and runs queued tasks one at a time in your current checkout. The queue CLI uses only the Python 3.11+ standard library.
+Multi-Turn Task Runner (`v0.6.1`) is a plugin for **Hermes Agent**, **Pi Coder (`pi`)**, **OpenAI Codex CLI (`codex`)**, and **Antigravity CLI (`agy`) / Antigravity IDE**. It slices approved specs into a `PLAN.md` file and runs queued tasks one at a time in your current checkout. The queue CLI uses only the Python 3.11+ standard library.
 
 Read the full guides, architecture blueprint, terminal demo, and API reference on the [Starlight documentation site](https://averyfreeman.github.io/task-runner/).
 
